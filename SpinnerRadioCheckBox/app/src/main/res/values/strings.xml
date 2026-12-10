@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">SpinnerRadioCheckBox</string>
+    <string-array name="Spinner_Agama">
+        <item>Islam</item>
+        <item>Khatolik</item>
+        <item>Protestan</item>
+        <item>Hindu</item>
+        <item>Budha</item>
+        <item>Lainnya</item>
+    </string-array>
+</resources>
